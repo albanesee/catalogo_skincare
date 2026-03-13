@@ -1,0 +1,31 @@
+
+body {
+  background-color: #ffe6f2
+}
+
+h2 {
+  color: #ff99ca;
+  text-align: center;
+  font-family: "Lucida Handwriting", cursive;
+}
+
+a {
+  font-family: "Courier New", monospace;
+  font-size: 10px;
+}
+
+div.polaroid {
+  width: 15%;
+  background-color: white;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+img {width: 100%}
+
+div.container {
+  text-align: center;
+  padding: 10px 20px;
+}
+
+
+
